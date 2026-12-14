@@ -1,16 +1,73 @@
-## Hi there 👋
+# Hola, soy Maia 👋
 
-<!--
-**MaiaVelazquez01/MaiaVelazquez01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de **Ingeniería en Sistemas** en Buenos Aires, Argentina 🇦🇷
+Soy una persona **curiosa**. Me gusta entender cómo funcionan las cosas, probarlas y encontrar dónde pueden fallar. Vengo del soporte técnico y hoy me estoy formando en **desarrollo web, testing y automatización**.
 
-Here are some ideas to get you started:
+## 🚀 Sobre este perfil
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Acá voy dejando registro de mi aprendizaje, con ejercicios, proyectos, automatizaciones y desafíos de mi formación.
+Cada repositorio es un paso más del camino. **Exploro, practico y mejoro cada día.**
+
+## 📚 En qué estoy ahora
+
+Estoy cursando un programa de **desarrollo web Full Stack con Inteligencia Artificial**, orientado a construir soluciones digitales de principio a fin.
+
+- 🌐 Desarrollo web Full Stack (frontend y backend)
+- 🤖 Inteligencia Artificial aplicada al desarrollo
+- 🗄️ Bases de datos y APIs
+- ⚙️ Automatización de procesos
+- 🔀 Git y GitHub
+- 🚢 Desarrollo y despliegue de aplicaciones
+
+---
+
+## 🛠️ Tecnologías y herramientas
+
+**Frontend**
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**Lenguajes**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+
+**Testing**
+![Cypress](https://img.shields.io/badge/Cypress-69D3A7?style=for-the-badge&logo=cypress&logoColor=black)
+
+**Herramientas**
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+## 📌 Proyectos destacados
+
+### 🧪 QA y Testing
+**[Challenge-Final-QA-Automation](https://github.com/MaiaVelazquez01/Challenge-Final-QA-Automation)**
+Testing manual y automatizado de un sistema web de reservas, con casos de prueba y reporte de bugs. · *Cypress · JavaScript*
+
+### 🌐 Frontend
+**[TFI_Front-End-JS](https://github.com/MaiaVelazquez01/TFI_Front-End-JS)**
+E-commerce interactivo que consume una API REST, con carrito en localStorage y diseño responsive. · *HTML · CSS · JavaScript*
+
+**[TalentoTech_Front-End-JS](https://github.com/MaiaVelazquez01/TalentoTech_Front-End-JS)**
+Ejercicios del curso de Front-End, documentando el aprendizaje paso a paso. · *HTML · CSS · JavaScript*
+
+### 🐍 Programación
+**[TFI_Python](https://github.com/MaiaVelazquez01/TFI_Python)**
+Sistema CRUD con validación de datos. · *Python*
+
+**[AyED](https://github.com/MaiaVelazquez01/AyED)**
+Algoritmos y estructuras de datos aplicados. · *C++*
+
+**[TPObjetos-LaOrquesta](https://github.com/MaiaVelazquez01/TPObjetos-LaOrquesta)**
+Programación orientada a objetos con estado, comportamiento y encapsulamiento. · *Wollok*
+
+➡️ [Ver todos mis repositorios](https://github.com/MaiaVelazquez01?tab=repositories)
+
+---
+
+## 🤝 Conectemos
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maiavelazquez)
