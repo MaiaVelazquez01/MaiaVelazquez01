@@ -1,9 +1,12 @@
-# Hola, soy Maia 👋
+# Hola, soy Maia <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30">
 
-Estudiante de **Ingeniería en Sistemas** en Buenos Aires, Argentina 🇦🇷
-Soy una persona **curiosa**. Me gusta entender cómo funcionan las cosas, probarlas y encontrar dónde pueden fallar. Vengo del soporte técnico y hoy me estoy formando en **desarrollo web, testing y automatización**.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&width=500&lines=Desarrollo+web+%C2%B7+Testing+%C2%B7+Automatizaci%C3%B3n)](https://git.io/typing-svg)
 
-## 🚀 Sobre este perfil
+Estudiante de **Ingeniería en Sistemas** en la UTN FRBA, con experiencia en **soporte de aplicaciones**.
+
+Me considero una persona curiosa. Me gusta aprender probando, rompiendo y volviendo a armar.
+
+## 🌱 Mi camino
 
 Acá voy dejando registro de mi aprendizaje, con ejercicios, proyectos, automatizaciones y desafíos de mi formación.
 Cada repositorio es un paso más del camino. **Exploro, practico y mejoro cada día.**
